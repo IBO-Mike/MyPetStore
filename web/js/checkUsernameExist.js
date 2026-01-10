@@ -35,7 +35,7 @@ $(function () {
                 if (resp === 'Exist') {
                     $feedback.text('用户名已存在').addClass('error');
                 } else if (resp === 'Not Exist') {
-                    $feedback.text('用户名可用').addClass('success');
+                    $feedback.text('√').addClass('success');
                 } else {
                     $feedback.text('').removeClass('error success');
                 }
@@ -68,7 +68,7 @@ $(function () {
             return;
         }
 
-        $password_feedback.text('密码格式合格').addClass('success');
+        $password_feedback.text('√').addClass('success');
     });
 
     //重复密码
@@ -88,7 +88,7 @@ $(function () {
             return;
         }
 
-        $repeat_feedback.text('两次密码一致').addClass('success');
+        $repeat_feedback.text('√').addClass('success');
     });
 
 });

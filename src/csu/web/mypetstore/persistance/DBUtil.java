@@ -4,9 +4,9 @@ import java.sql.*;
 
 public class DBUtil {
     private static final String DRIVER = "com.mysql.cj.jdbc.Driver";
-    private static final String URL = "jdbc:mysql://localhost:3306/mypetstore";
+    private static final String URL = "jdbc:mysql://localhost:3306/xxx";//将
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "password";
+    private static final String PASSWORD = "";//填自己的数据库密码
 
     public static Connection getConnection() {
         Connection connection = null;

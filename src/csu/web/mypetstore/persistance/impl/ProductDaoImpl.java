@@ -24,6 +24,13 @@ public class ProductDaoImpl implements ProductDao {
     private static final String SEARCH_PRODUCT_LIST =
             "select PRODUCTID, NAME, DESCN as description, CATEGORY as categoryId from PRODUCT WHERE lower(name) like ?";
 
+    private String normalizeDesc(String desc) {
+        if (desc == null) {
+            return null;
+        }
+        return desc.replace("../images/", "images/");
+    }
+
     @Override
     public List<Product> getProductListByCategory(String categoryId) {
         List<Product> productList = new ArrayList<Product>();
@@ -36,7 +43,7 @@ public class ProductDaoImpl implements ProductDao {
                 Product product = new Product();
                 product.setProductId(resultSet.getString(1));
                 product.setName(resultSet.getString(2));
-                product.setDescription(resultSet.getString(3));
+                product.setDescription(normalizeDesc(resultSet.getString(3)));
                 product.setCategoryId(resultSet.getString(4));
                 productList.add(product);
             }
@@ -60,7 +67,7 @@ public class ProductDaoImpl implements ProductDao {
             while (resultSet.next()) {
                 product.setProductId(resultSet.getString(1));
                 product.setName(resultSet.getString(2));
-                product.setDescription(resultSet.getString(3));
+                product.setDescription(normalizeDesc(resultSet.getString(3)));
                 product.setCategoryId(resultSet.getString(4));
             }
             DBUtil.closeResultSet(resultSet);
@@ -83,7 +90,7 @@ public class ProductDaoImpl implements ProductDao {
             while (resultSet.next()) {
                 product.setProductId(resultSet.getString(1));
                 product.setName(resultSet.getString(2));
-                product.setDescription(resultSet.getString(3));
+                product.setDescription(normalizeDesc(resultSet.getString(3)));
                 product.setCategoryId(resultSet.getString(4));
             }
             DBUtil.closeResultSet(resultSet);
@@ -107,7 +114,7 @@ public class ProductDaoImpl implements ProductDao {
                 Product product = new Product();
                 product.setProductId(resultSet.getString(1));
                 product.setName(resultSet.getString(2));
-                product.setDescription(resultSet.getString(3));
+                product.setDescription(normalizeDesc(resultSet.getString(3)));
                 product.setCategoryId(resultSet.getString(4));
                 productList.add(product);
             }

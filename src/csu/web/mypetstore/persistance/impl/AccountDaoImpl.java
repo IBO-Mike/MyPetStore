@@ -251,17 +251,8 @@ public class AccountDaoImpl implements AccountDao {
         account.setListOption(rs.getInt("listOption") == 1);
         account.setBannerOption(rs.getInt("bannerOption") == 1);
         String rawBanner = rs.getString("bannername");
-        if (rawBanner != null && rawBanner.contains("src")) {
-            int start = rawBanner.indexOf("src");
-            int firstQuote = rawBanner.indexOf("'", start);
-            int secondQuote = rawBanner.indexOf("'", firstQuote + 1);
-            if (firstQuote != -1 && secondQuote != -1) {
-                rawBanner = rawBanner.substring(firstQuote + 1, secondQuote);
-                int lastSlash = rawBanner.lastIndexOf("/");
-                if (lastSlash != -1) {
-                    rawBanner = rawBanner.substring(lastSlash + 1);
-                }
-            }
+        if (rawBanner != null) {
+            rawBanner = rawBanner.replace("../images/", "images/");
         }
         account.setBannerName(rawBanner);
         return account;

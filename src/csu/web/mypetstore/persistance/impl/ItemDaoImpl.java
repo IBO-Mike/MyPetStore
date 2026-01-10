@@ -24,6 +24,13 @@ public class ItemDaoImpl implements ItemDao {
     private static final String GET_ITEM =
             "select I.ITEMID, LISTPRICE, UNITCOST, SUPPLIER AS supplierId, I.PRODUCTID AS \"product.productId\", NAME AS \"product.name\", DESCN AS \"product.description\", CATEGORY AS \"product.categoryId\", STATUS, ATTR1 AS attribute1, ATTR2 AS attribute2, ATTR3 AS attribute3, ATTR4 AS attribute4, ATTR5 AS attribute5, QTY AS quantity from ITEM I, INVENTORY V, PRODUCT P where P.PRODUCTID = I.PRODUCTID and I.ITEMID = V.ITEMID and I.ITEMID = ?";
 
+    private String normalizeDesc(String desc) {
+        if (desc == null) {
+            return null;
+        }
+        return desc.replace("../images/", "images/");
+    }
+
     @Override
     public void updateInventoryQuantity(Map<String, Object> param) {
         String itemId = (String) param.get("itemId");
@@ -84,7 +91,7 @@ public class ItemDaoImpl implements ItemDao {
                 Product product = new Product();
                 product.setProductId(resultSet.getString(5));
                 product.setName(resultSet.getString(6));
-                product.setDescription(resultSet.getString(7));
+                product.setDescription(normalizeDesc(resultSet.getString(7)));
                 product.setCategoryId(resultSet.getString(8));
                 item.setProduct(product);
                 item.setStatus(resultSet.getString(9));
@@ -125,7 +132,7 @@ public class ItemDaoImpl implements ItemDao {
                 Product product = new Product();
                 product.setProductId(resultSet.getString(5));
                 product.setName(resultSet.getString(6));
-                product.setDescription(resultSet.getString(7));
+                product.setDescription(normalizeDesc(resultSet.getString(7)));
                 product.setCategoryId(resultSet.getString(8));
                 item.setProduct(product);
 
