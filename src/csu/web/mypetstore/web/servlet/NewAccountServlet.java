@@ -72,6 +72,7 @@ public class NewAccountServlet extends HttpServlet {
         }
     }
     private boolean validate(){
+        //判空
         if(username == null || username.isEmpty()){
             msg="用户名不能为空";
             return false;
@@ -79,6 +80,39 @@ public class NewAccountServlet extends HttpServlet {
             msg="密码不能为空";
             return false;
         }
+        //判断用户名
+        if(username.length() < 5) {
+            msg="用户名不能少于5位";
+            return false;
+        } else if(username.length() > 20) {
+            msg="用户名不能多于20位";
+            return false;
+        }
+        //判断密码
+        if(password.length() < 8) {
+            msg="密码不能少于8位";
+            return false;
+        } else if(password.length() > 20) {
+            msg="密码不能多于20位";
+            return false;
+        }
+        boolean numVis=false,charVis=false;
+        for(int i=0;i<password.length();i++) {
+            if(password.charAt(i)>='0'&&password.charAt(i)<='9') {
+                numVis=true;
+            }
+            else if(password.charAt(i)>='A'&&password.charAt(i)<='Z') {
+                charVis=true;
+            }
+            else if(password.charAt(i)>='a'&&password.charAt(i)<='z') {
+                charVis=true;
+            }
+        }
+        if(!numVis || !charVis) {
+            msg="密码必须包含字母和数字";
+            return false;
+        }
+        //判断重复密码
         if(!repeatedPassword.equals(password))
         {
             msg="两次密码输入不一致";
