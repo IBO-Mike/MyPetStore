@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd"
+         version="4.0">
+
+    <servlet>
+        <servlet-name>MainFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.MainFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MainFormServlet</servlet-name>
+        <url-pattern>/mainForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CategoryFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.CategoryFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CategoryFormServlet</servlet-name>
+        <url-pattern>/categoryForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ProductFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.ProductFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProductFormServlet</servlet-name>
+        <url-pattern>/productForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ItemFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.ItemFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ItemFormServlet</servlet-name>
+        <url-pattern>/itemForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddItemToCartServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.AddItemToCartServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddItemToCartServlet</servlet-name>
+        <url-pattern>/addItemToCart</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>UpdateCartServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.UpdateCartServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateCartServlet</servlet-name>
+        <url-pattern>/updateCart</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>CartFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.CartFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CartFormServlet</servlet-name>
+        <url-pattern>/cartForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RemoveCartItemServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.RemoveCartItemServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RemoveCartItemServlet</servlet-name>
+        <url-pattern>/removeCartItem</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>SignOnFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.SignOnFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SignOnFormServlet</servlet-name>
+        <url-pattern>/signOnForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>NewOrderServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.NewOrderFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NewOrderServlet</servlet-name>
+        <url-pattern>/newOrderForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>SignOnServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.SignOnServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SignOnServlet</servlet-name>
+        <url-pattern>/signOn</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AccountInformationFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.AccountInformationFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AccountInformationFormServlet</servlet-name>
+        <url-pattern>/accountInformationForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>SignOutServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.SignOutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SignOutServlet</servlet-name>
+        <url-pattern>/signOut</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>NewAccountFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.NewAccountFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NewAccountFormServlet</servlet-name>
+        <url-pattern>/newAccountForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>NewAccountServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.NewAccountServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NewAccountServlet</servlet-name>
+        <url-pattern>/newAccount</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>EditAccountServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.EditAccountServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditAccountServlet</servlet-name>
+        <url-pattern>/editAccount</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>EditAccountFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.EditAccountFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditAccountFormServlet</servlet-name>
+        <url-pattern>/editAccountForm</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>NewCaptchaServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.NewCaptchaServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>NewCaptchaServlet</servlet-name>
+        <url-pattern>/newCaptcha</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RegisterSuccessFormServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.RegisterSuccessFormServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterSuccessFormServlet</servlet-name>
+        <url-pattern>/registerSuccessForm</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ViewLogServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.ViewLogServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewLogServlet</servlet-name>
+        <url-pattern>/viewLog</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ClearLogServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.ClearLogServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ClearLogServlet</servlet-name>
+        <url-pattern>/clearLog</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ProductAutoCompleteServlet</servlet-name>
+        <servlet-class>csu.web.mypetstore.web.servlet.ProductAutoCompleteServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProductAutoCompleteServlet</servlet-name>
+        <url-pattern>/productAuto</url-pattern>
+    </servlet-mapping>
+</web-app>
